@@ -179,9 +179,23 @@ nav {
     margin-right: 10px;
 }
 
+.hero .badge .meta-mark {
+    height: 32px;
+}
+
 .badge span {
     font-weight: 500;
     font-size: 14px;
+}
+
+.badge .chatgpt-mark {
+    filter: invert(1);
+}
+
+.ai-offer-link {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
 }
 
 .hero h1 {
@@ -569,6 +583,52 @@ nav {
 .quote-link .quote-author,
 .quote-link .author-info {
     color: inherit;
+}
+
+.ai-banner {
+    padding-bottom: clamp(40px, 6vw, 80px);
+}
+
+.ai-banner-panel {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #203143;
+    color: #fff;
+}
+
+.ai-banner-copy {
+    align-self: center;
+    padding: clamp(24px, 4vw, 56px);
+}
+
+.ai-banner-copy h2 {
+    font-size: clamp(28px, 3.5vw, 48px);
+}
+
+.ai-banner-copy p {
+    max-width: 52ch;
+    margin: 14px 0 24px;
+    color: #e2e8ef;
+}
+
+.ai-banner-panel img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+    .ai-banner-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .ai-banner-panel img {
+        height: auto;
+        max-height: 220px;
+    }
 }
 
 /* Consultation Section */
