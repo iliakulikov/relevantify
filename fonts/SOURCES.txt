@@ -1,0 +1,19 @@
+﻿Self-hosted Latin variable fonts (SIL Open Font License 1.1)
+
+Versions and project URLs below are from the bundled WOFF2 name tables.
+The original download endpoints for these subsets were not recorded.
+
+Inter-latin.woff2
+  Inter 4.001, git-66647c0bb — https://github.com/rsms/inter
+  License: https://raw.githubusercontent.com/rsms/inter/66647c0bb/LICENSE.txt
+  SHA-256: 3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62
+
+JetBrains-Mono-latin.woff2
+  JetBrains Mono 2.211 — https://github.com/JetBrains/JetBrainsMono
+  License: https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/OFL.txt
+  SHA-256: 83c005d49d8a6a50474c73a5a36ac0468076e9c4a29da7bdb14995d80560a5be
+
+Space-Grotesk-latin.woff2
+  Space Grotesk 2.000 — https://github.com/floriankarsten/space-grotesk
+  License: https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/OFL.txt
+  SHA-256: 0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d
