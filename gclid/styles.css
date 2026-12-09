@@ -11,14 +11,15 @@
   --ui-color-typography-body: var(--ui-color-n-000);
   --ui-color-typography-note: var(--ui-color-n-000);
   --ui-color-typography-button: var(--ui-color-n-000);
-  --ui-typography-typeface: "Inter", sans-serif;
+  --ui-typography-typeface: var(--font-body);
+  --ui-typography-heading-typeface: var(--font-display);
   --ui-typography-h1: 2rem;
   --ui-typography-h2: 1.5rem;
   --ui-typography-p: 1rem;
   --ui-typography-s: 0.8rem;
-  --ui-typography-h1-leading: 1.2;
+  --ui-typography-h1-leading: 1.15;
   --ui-typography-h2-leading: 1.2;
-  --ui-typography-p-leading: 1.5;
+  --ui-typography-p-leading: 1.55;
   --ui-typography-margin-heading: 0.75rem;
   --ui-typography-margin-body: 1rem;
   --ui-layout-container: 1.25rem;
@@ -64,12 +65,16 @@ h2 {
   margin-bottom: var(--ui-typography-margin-heading);
 }
 h1 {
+  font-family: var(--ui-typography-heading-typeface);
   font-size: var(--ui-typography-h1);
   line-height: var(--ui-typography-h1-leading);
+  letter-spacing: var(--tracking-display);
 }
 h2 {
+  font-family: var(--ui-typography-heading-typeface);
   font-size: var(--ui-typography-h2);
   line-height: var(--ui-typography-h2-leading);
+  letter-spacing: var(--tracking-heading);
 }
 p,
 ul {

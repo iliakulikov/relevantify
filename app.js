@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 .then(response => {
                     if (response.ok) {
                         // On success, redirect to thank you page
-                        window.location.href = 'thankyou.html';
+                        window.location.href = form.dataset.thankYou || 'thankyou.html';
                     } else {
                         throw new Error('Network response was not ok');
                     }

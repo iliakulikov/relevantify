@@ -6,9 +6,9 @@
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-body);
     font-size: 16px;
-    line-height: 1.5;
+    line-height: var(--lh-body);
     color: #333;
     background-color: #fff;
 }
@@ -18,9 +18,10 @@ html {
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Geologica', sans-serif;
-    font-weight: 600;
-    line-height: 1.2;
+    font-family: var(--font-display);
+    font-weight: var(--weight-display);
+    line-height: var(--lh-heading);
+    letter-spacing: var(--tracking-heading);
 }
 
 a {
@@ -49,7 +50,8 @@ ul {
     transition: all 0.3s ease;
     cursor: pointer;
     text-align: center;
-    font-family: 'Geologica', sans-serif;
+    font-family: var(--font-display);
+    line-height: var(--lh-ui);
 }
 
 .btn-primary {
@@ -185,15 +187,16 @@ nav {
 .hero h1 {
     font-size: 64px;
     margin-bottom: 45px;
-    line-height: 65px;
+    line-height: var(--lh-display);
+    letter-spacing: var(--tracking-display);
 }
 
 .hero-description {
     color: #D0D3DC;
     margin-bottom: 45px;
     font-size: 20px;
-    line-height: 28px;
-    font-weight: 300; /* Add regular font weight */
+    line-height: 1.4;
+    font-weight: 400;
 }
 
 .hero-buttons {
@@ -356,7 +359,7 @@ nav {
     margin-bottom: 24px;
     font-size: 15px;
     color: #555;
-    font-weight: 300;
+    font-weight: 400;
 }
 
 .feature-list li {
@@ -424,7 +427,7 @@ nav {
     font-size: 22px;
     font-weight: 600;
     color: #1A7AE4;
-    font-family: 'Geologica', sans-serif;
+    font-family: var(--font-display);
 }
 
 .case-url span {
@@ -706,8 +709,9 @@ nav {
     padding: 16px;
     border: 1px solid #D9D9D9;
     border-radius: 8px;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-body);
     font-size: 16px;
+    line-height: var(--lh-ui);
     background-color: #fff;
 }
 
@@ -771,7 +775,7 @@ footer {
 }
 
 .footer-info p {
-    font-weight: 300;
+    font-weight: 400;
     font-size: 14px;
     margin-bottom: 6px;
 }
@@ -1025,7 +1029,7 @@ footer {
 
     .hero-description {
         font-size: 20px;
-        line-height: 24px;
+        line-height: 1.2;
         margin-bottom: 30px;
     }
 
@@ -1265,7 +1269,7 @@ footer {
 @media (max-width: 600px) {
     .hero h1 {
         font-size: 40px;
-        line-height: 44px;
+        line-height: 1.1;
     }
     .hero-description {
         font-size: 16px;
@@ -1363,7 +1367,8 @@ footer {
     cursor: pointer;
     transition: all 0.2s ease;
     white-space: nowrap;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    font-family: var(--font-body);
+    line-height: var(--lh-ui);
 }
 
 .cookie-btn:hover {
