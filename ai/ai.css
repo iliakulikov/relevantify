@@ -939,20 +939,15 @@ details p {
   color:var(--line);
 }
 
-.consult-symbol {
+.consult-portrait {
   display:block;
-  width:68px;
-  height:auto;
   margin-bottom:24px;
-  fill:none;
-  stroke:var(--on-dark);
-  stroke-width:2.4;
-  stroke-linecap:round;
-  stroke-linejoin:round;
 }
 
-.consult-symbol .symbol-accent {
-  stroke:var(--accent);
+/* Trace the hair above the circular frame instead of exposing a strip of the photo. */
+.consult-portrait img {
+  mask:radial-gradient(circle at 50% 42px,#000 34px,transparent 35px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 77'%3E%3Cpath d='M4 23Q6 13 14 9Q20 5 28 5Q35 5 38 3Q41 4 41 10L45 16L49 23Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 
 .contact h2 {
