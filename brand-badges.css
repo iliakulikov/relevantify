@@ -60,15 +60,66 @@
   color: inherit;
 }
 
+.brand-badges .mobile-group-label {
+  display: none;
+}
+
 @media (max-width: 600px) {
   .brand-badges {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-rows: minmax(48px, auto);
-    gap: 4px 12px;
+    gap: 10px 12px;
+    padding: 20px 0;
   }
 
-  .brand-badges li:last-child:nth-child(odd) {
+  .brand-badges li {
+    width: 100%;
+    min-height: 52px;
+    text-align: center;
+  }
+
+  .brand-badges a {
+    width: 100%;
+    min-height: 52px;
+    justify-content: center;
+    white-space: normal;
+    line-height: 1.2;
+  }
+
+  .brand-badges img {
+    height: 20px;
+    width: auto;
+  }
+
+  .brand-badges .mobile-group-label {
+    display: block;
     grid-column: 1 / -1;
+    min-height: auto;
+    text-align: left;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #8f949e;
+    padding-top: 6px;
+  }
+
+  .brand-badges .mobile-group-label:first-child {
+    padding-top: 0;
+  }
+
+  .brand-badges img.logo-amd,
+  .brand-badges img.logo-intel {
+    height: 40px;
+  }
+}
+
+@media (max-width: 420px) {
+  .brand-badges img {
+    height: 22px;
+  }
+
+  .brand-badges img.logo-amd,
+  .brand-badges img.logo-intel {
+    height: 44px;
   }
 }

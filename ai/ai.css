@@ -941,6 +941,10 @@ details p {
 
 .consult-portrait {
   display:block;
+  width:76px;
+  height:76px;
+  border:0;
+  background:none;
   margin-bottom:24px;
 }
 
