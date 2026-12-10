@@ -24,6 +24,10 @@
   filter: brightness(0) invert(var(--logo-tone, 38%));
 }
 
+.brand-badges img.hermes-portrait {
+  filter: none;
+}
+
 .brand-badges li {
   display: inline-flex;
   align-items: center;

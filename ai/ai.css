@@ -812,6 +812,7 @@ h2 {
 }
 
 .steps {
+  align-self:center;
   margin-top:0;
 }
 
@@ -820,6 +821,9 @@ h2 {
   grid-template-columns:35px 1fr;
   gap:15px;
   padding:23px 0;
+}
+
+.step:not(:last-child) {
   border-bottom:1px solid var(--subtle);
 }
 
