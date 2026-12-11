@@ -28,6 +28,10 @@
   filter: grayscale(1) contrast(.75);
 }
 
+:root[data-theme=light] .brand-badges img.hermes-portrait {
+  filter: grayscale(1) contrast(.45) brightness(1.38);
+}
+
 .brand-badges li {
   display: inline-flex;
   align-items: center;
@@ -96,6 +100,13 @@
   .brand-badges img {
     height: 21px;
     width: auto;
+  }
+
+  .brand-badges img.hermes-portrait {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex: none;
   }
 
   .brand-badges li.is-clone {
