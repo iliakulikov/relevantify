@@ -127,7 +127,7 @@ nav {
 
 /* Hero Section */
 .hero {
-    background: url('img/blurry-gradient.jpg') no-repeat center center;
+    background: url('img/blurry-gradient.webp') no-repeat center center;
     background-size: cover;
     background-color: #172552; /* Fallback color */
     color: #fff;
@@ -954,7 +954,7 @@ footer {
 
 /* Legal Pages (Privacy & Terms) */
 .page-header {
-    background: url('img/blurry-gradient.jpg') no-repeat center center;
+    background: url('img/blurry-gradient.webp') no-repeat center center;
     background-size: cover;
     background-color: #172552;
     color: #fff;
