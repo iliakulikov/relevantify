@@ -1,0 +1,127 @@
+/* Shared with the approved private AI layout: type, navigation, pills and footer. */
+.site-header:not(.open,.solid) {background:linear-gradient(#03081988,transparent)}
+.header-inner {width:min(calc(100% - var(--pad)*2),var(--width));margin:auto}
+.header-inner .top-cta {justify-self:end}
+.intro,.ad-intro {position:relative;isolation:isolate;overflow:hidden}
+.intro::before,.ad-intro::before {
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(0deg,var(--bg),transparent 40%,#03081b22),
+    linear-gradient(90deg,#03081bf7,#061029bb 40%,#06102915 86%),
+    url(/ai/assets/ireland/sun.webp) center 53%/cover;
+}
+.welcome,.pitch {
+  min-height:min(100svh,1050px);padding-block:clamp(125px,17svh,205px) clamp(44px,7svh,90px);
+  display:grid;align-content:center;position:relative;
+}
+.ilia {
+  position:absolute;right:-3%;bottom:0;height:min(83%,61vw);width:auto;z-index:-1;
+  mask-image:linear-gradient(black 58%,transparent 99%);filter:saturate(.76);
+}
+.bio {width:58%}
+.bio h1 {font-size:clamp(4rem,7.9vw,8.5rem);line-height:.98}
+h1 span {color:var(--ice)}
+.bio>p:last-child,.pitch p,.career>div>p {
+  margin-top:26px;font-size:clamp(1.05rem,1.42vw,1.45rem);max-width:28em;line-height:1.55;color:#d4dfef;
+}
+.choices {display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:clamp(32px,6svh,72px);max-width:925px;width:80%}
+.choices a {
+  background:linear-gradient(120deg,#1d3858ab,#091428c9);backdrop-filter:blur(20px);
+  padding:clamp(22px,2.1vw,36px);border:1px solid #c6e7ff40;border-radius:22px;
+}
+.choices h2 {display:flex;align-items:center;justify-content:space-between;font-size:clamp(1.75rem,2.6vw,2.8rem);letter-spacing:-.045em}
+.choices svg {color:var(--ice);width:1em;height:1em;transition:transform .25s}
+.choices p {margin-top:13px;font-size:clamp(1rem,1.18vw,1.2rem);line-height:1.45;color:#d0ddee;max-width:22em}
+.choices a:hover,.choices a:focus-visible {border-color:var(--ice);background-color:#254d79;color:white}
+.choices a:hover svg {transform:translateX(6px)}
+.career,.consultation-content,.case-studies-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7vw}
+.career ol {margin:0;padding:0;list-style:none}
+.career li {border-top:1px solid var(--line);padding-block:24px}
+.career li p:first-child {font: .84rem JetBrains,monospace;color:var(--ice);margin-bottom:10px}
+.career .actions,.pitch .actions {margin-top:32px;gap:26px}
+.career>div {position:sticky;top:18vh;align-self:start}
+footer.wrap {border-top:1px solid var(--line)}
+.ad-intro::before {
+  background:linear-gradient(0deg,var(--bg),transparent 33%),linear-gradient(90deg,#03081bf5,#05102bb5 54%,#0816388a),
+    url(/ai/assets/ireland/lake.webp) center/cover;
+}
+.pitch {grid-template-columns:53% 47%;align-items:center}
+.pitch h1 {font-size:clamp(3rem,5.25vw,5.7rem);text-wrap:balance}
+.platforms {display:flex;align-items:center;gap:10px;margin-bottom:26px;font-size:.95rem;color:var(--ice)}
+.platforms img {width:24px;height:24px;object-fit:contain}
+.platforms img:last-of-type {filter:brightness(0) invert(1);margin-right:5px}
+.visual {position:relative;width:110%;margin-left:0;pointer-events:none}
+.visual canvas {display:block;width:100%;aspect-ratio:1}
+#pause {position:absolute;right:9%;bottom:4%;border:1px solid #fff4;border-radius:50%;width:40px;height:40px;pointer-events:auto;color:white}
+#pause:hover {background:#fff2}
+.ads main>section+section {border-top:1px solid var(--line)}
+.ads .section>div:first-child>p {font-size:1.2rem;margin-block:20px 50px;max-width:38em}
+.strategy-cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:step}
+.strategy-card,.ad-price,.contact-form {border-radius:24px;background:linear-gradient(130deg,#142240,#0a1023);border:1px solid var(--line);padding:clamp(24px,2.5vw,45px)}
+.strategy-card::before {counter-increment:step;content:"0" counter(step);display:block;font:1rem JetBrains,monospace;color:var(--ice);margin-bottom:36px}
+.strategy-card h3,.case-url,.ad-price h3 {font-size:clamp(1.5rem,2vw,2.2rem);font-weight:550;line-height:1.17;letter-spacing:-.045em;margin-bottom:18px}
+.feature-list {padding:20px 0;list-style:none}
+.feature-list li,.process-step,.metric-item {display:flex;align-items:baseline;gap:12px;margin-block:12px}
+.feature-list li::before {content:"✓";color:var(--ice)}
+.case-studies {background:var(--panel)}
+.laptop-mockup {width:100%;aspect-ratio:1.7;object-fit:contain;margin-bottom:28px}
+.case-url span,.author-info,.contact-item,.offer-box>p {font-size:.92rem;color:var(--gray);letter-spacing:normal}
+.case-url a,.contact-item a,.author-info {color:var(--ice)}
+.case-url a:hover,.contact-item a:hover,.quote-link:hover .author-info {text-decoration:underline}
+.case-process,.case-quote {margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.step-circle {font: .88rem JetBrains,monospace;color:var(--ice)}
+.step-title {font-weight:600}
+.step-description {color:var(--gray)}
+.metric-item {align-items:center;margin-top:20px}
+.metric-icon {color:var(--ice);width:14px}
+.metric-text strong {font-size:1.6rem;color:var(--ice);letter-spacing:-.045em}
+.quote-text {font-size:1.15rem;color:#d8e6fa;margin:15px 0}
+.quote-author {display:inline-block;background:white;padding:5px 10px 7px;border-radius:7px}
+.ad-price .eyebrow {margin-bottom:12px}
+.ad-price p {color:#cedaea}
+.contact-info {margin-top:22px}
+.contact-form {align-self:start}
+.contact-form label {display:block;font-size:.94rem;margin-bottom:7px}
+.contact-form :is(input:not([type=hidden]),textarea) {width:100%;background:#050a19;border:1px solid #fff3;border-radius:10px;padding:12px 16px;margin-bottom:18px}
+.contact-form button {width:100%}
+.spinner {display:none;border:2px solid #07141f44;border-top-color:#07141f;border-radius:50%;width:18px;height:18px;animation:rotate .8s linear infinite}
+@keyframes rotate {to{transform:rotate(360deg)}}
+.cookie-consent {position:fixed;bottom:16px;left:50%;transform:translateX(-50%);width:min(92%,490px);background:#091327f7;padding:14px 20px;border:1px solid var(--line);border-radius:16px;z-index:25}
+.cookie-consent.hidden {display:none}
+.cookie-consent-content {display:flex;gap:18px;align-items:center;justify-content:space-between;font-size:.85rem}
+.cookie-consent-content p {color:#d3ddeb}
+.cookie-btn {color:var(--ice);font-weight:600}
+@media(max-width:1000px){
+  .choices {width:94%}
+  .strategy-cards {grid-template-columns:1fr}
+  .strategy-card::before {margin-bottom:14px}
+  .feature-list {padding-bottom:0}
+  .pitch h1 {font-size:4.9vw}
+  .pitch .actions {gap:16px}
+}
+@media(max-width:760px){
+  .welcome,.pitch {min-height:auto;padding-block:110px 42px}
+  .bio {width:100%}
+  .bio h1 {font-size:clamp(2.6rem,9.1vw,4.2rem)}
+  .bio .eyebrow {font-size:.7rem;gap:7px;margin-bottom:18px}
+  .ilia {height:auto;width:54%;right:-13%;top:94px;mask-image:linear-gradient(black 40%,transparent 95%)}
+  .intro::before {background:linear-gradient(0deg,var(--bg) 26%,transparent 78%),linear-gradient(90deg,#03091bee,transparent),url(/ai/assets/ireland/sun.webp) center top / auto 70% no-repeat}
+  .bio>p:last-child {width:92%;margin-top:clamp(60px,17vw,120px);font-size:1rem;text-shadow:0 1px 5px #030816}
+  .choices,.career,.pitch,.consultation-content,.case-studies-grid {grid-template-columns:1fr;width:auto;gap:36px}
+  .choices {gap:12px;margin-top:26px}
+  .choices a {padding:18px 22px}
+  .choices h2 {font-size:1.6rem}
+  .choices p {font-size:.95rem;margin-top:8px;max-width:none}
+  .career>div {position:static}
+  .career,.pitch {width:calc(100% - var(--pad)*2)}
+  .pitch {gap:0}
+  .pitch h1 {font-size:clamp(2.55rem,9.5vw,4rem)}
+  .visual {width:min(112%,470px);justify-self:center;margin:-10px 0 -25px}
+  .platforms {font-size:.86rem;gap:7px}
+  .platforms img {width:20px;height:20px}
+  .case-studies-grid,.consultation-content {gap:60px}
+  .section {padding-block:60px}
+  .section h2 {font-size:2.5rem}
+  .pitch .primary {padding-inline:17px;font-size:.94rem}
+  .pitch .actions {font-size:.93rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.choices svg{transition:none}}

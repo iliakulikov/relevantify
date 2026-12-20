@@ -15,7 +15,7 @@ function getParameterByName(name, url) {
   window.onload = function getGclid() {
     var value = getParameterByName("gclid");
     var e = document.getElementById("gclid");
-    e.value = value;
+    if (e) e.value = value;
   };
   
   // Post to spreadsheets and redirect on success
@@ -23,7 +23,7 @@ function getParameterByName(name, url) {
     "https://script.google.com/macros/s/AKfycbxuIGOI9fb1VTeXAwnIDnysD_gfzjkSA0lFYnk1vTD1aa_HPUJ7833Rz9O0k8rBVdxo/exec";
   const form = document.forms["submit-to-google-sheet"];
   
-  document.forms["submit-to-google-sheet"].addEventListener(
+  form?.addEventListener(
     "submit",
     function (event) {
       event.preventDefault(); // Prevent the default form submission action

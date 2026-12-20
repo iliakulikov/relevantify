@@ -1300,8 +1300,8 @@ footer {
     }
     
     .footer-links {
-        grid-template-columns: repeat(2, minmax(120px, auto));
-        gap: 30px 40px;
+        grid-template-columns: repeat(2, minmax(0, auto));
+        gap: 30px min(8vw, 40px);
     }
     
     .footer-links .column h4 {

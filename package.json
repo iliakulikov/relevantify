@@ -1,0 +1,12 @@
+{
+  "name": "offline-story",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "0.25.9",
+    "three": "0.179.1"
+  },
+  "scripts": {
+    "scene": "esbuild src/ai.js --bundle --minify --format=esm --outfile=ai/scene.js && esbuild src/funnel.js --bundle --minify --format=esm --outfile=ads/funnel.js"
+  }
+}

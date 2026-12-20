@@ -1,0 +1,21 @@
+# Relevantify
+
+> Ilia Kulikov founded Relevantify in Wicklow, Ireland. He manages online advertising campaigns and builds private AI computers for businesses.
+
+## Services
+
+- [Online Ads](https://relevantify.com/ads/): Google, Meta and Reddit campaigns, landing pages and lead tracking. From €300/month plus VAT, with 10 hours of setup in month one and up to 6 hours per month thereafter. Additional work costs €50/hour plus VAT.
+- [Private AI](https://relevantify.com/ai/): Run AI on confidential documents over an office network. Local models can work without internet access.
+- [AI pricing](https://relevantify.com/ai/#pricing): Rent a server for €300/month. Estimated purchases are €2,000–€5,000 for starter hardware or from €5,000 for an upgraded build. Ongoing support is a separate €300/month. A quote confirms the configuration and applicable VAT.
+- [Private AI questions](https://relevantify.com/ai/#faq): Privacy, model selection, connectivity, hardware and usage limits.
+
+## Experience and contact
+
+- [Ilia Kulikov](https://relevantify.com/): Founder and former Google Ireland account manager.
+- [Professional history](https://relevantify.com/about.html): Experience, work process and previous projects.
+- [Advertising case studies](https://relevantify.com/ads/#cases): EventGenie and EPOS Solutions.
+- [Advertising consultation](https://relevantify.com/ads/#consultation)
+- [Private AI consultation](https://relevantify.com/ai/#contact)
+
+Email: ilia@relevantify.com
+Phone: +353 85 211 1800
